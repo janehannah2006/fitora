@@ -1,0 +1,8 @@
+{
+  "name": "FITORA – Fitness Club",
+  "description": "Premium fitness club website and member management platform located in Anna Nagar, Chennai, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
